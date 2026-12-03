@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Static fallback config; AdSkipService.onServiceConnected() narrows eventTypes and
+  packageNames further at runtime, but Android reads this file before the service's
+  first callback, so it has to describe real values too.
+-->
+<accessibility-service xmlns:android="http://schemas.android.com/apk/res/android"
+    android:accessibilityEventTypes="typeWindowContentChanged|typeWindowStateChanged"
+    android:accessibilityFeedbackType="feedbackGeneric"
+    android:accessibilityFlags="flagRetrieveInteractiveWindows"
+    android:canRetrieveWindowContent="true"
+    android:notificationTimeout="150"
+    android:packageNames="com.google.android.youtube.tv,com.google.android.youtube"
+    android:description="@string/accessibility_service_description"
+    android:settingsActivity="com.tclremote.adskip.MainActivity" />

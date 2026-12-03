@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TCL Ad Skipper</string>
+    <string name="open_accessibility_settings">Open accessibility settings</string>
+    <string name="skip_ads_label">Skip ads automatically</string>
+
+    <string name="status_not_granted">Not turned on yet.\nTap below, find "TCL Ad Skipper" under Downloaded apps, and switch it on.</string>
+    <string name="status_paused">Permission granted, but skipping is paused.</string>
+    <string name="status_active">Active — watching YouTube for the Skip button.</string>
+
+    <string name="count_none_yet">No ads skipped yet.</string>
+    <plurals name="count_skipped">
+        <item quantity="one">%d ad skipped</item>
+        <item quantity="other">%d ads skipped</item>
+    </plurals>
+
+    <!-- Shown by Android's own Accessibility settings screen, not by this app -->
+    <string name="accessibility_service_description">Watches the YouTube app for its "Skip ad" button and taps it automatically, as soon as it becomes clickable. Does not watch or change anything in any other app, and sends nothing over the network.</string>
+    <string name="accessibility_service_label">Auto-skip YouTube ads</string>
+</resources>

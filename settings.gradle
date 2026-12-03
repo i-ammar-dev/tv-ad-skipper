@@ -1,0 +1,2 @@
+rootProject.name = "TCL Ad Skipper"
+include ':app'
